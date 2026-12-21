@@ -1,0 +1,4 @@
+# Azure Functions 執行環境會自動安裝這份清單
+azure-functions>=1.21.0
+azure-data-tables>=12.5.0
+requests>=2.31.0

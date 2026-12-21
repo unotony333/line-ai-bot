@@ -1,0 +1,23 @@
+# 機密設定：絕對不要上傳
+local.settings.json
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Azurite 本機資料
+.azurite/
+__azurite_db_*.json
+__blobstorage__/
+__queuestorage__/
+
+# 測試輸出
+results_*.csv
+
+# 編輯器
+.vscode/settings.json
+.idea/

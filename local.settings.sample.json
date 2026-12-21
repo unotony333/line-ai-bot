@@ -1,0 +1,30 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+
+    "LINE_CHANNEL_SECRET": "dev-secret-change-me",
+    "LINE_CHANNEL_ACCESS_TOKEN": "",
+    "LINE_DRY_RUN": "true",
+
+    "AI_PROVIDER": "echo",
+    "AI_API_KEY": "",
+    "AI_MODEL": "",
+    "AI_BASE_URL": "",
+    "AI_MAX_TOKENS": "800",
+    "AI_TOKEN_PARAM": "max_completion_tokens",
+    "AI_REASONING_EFFORT": "",
+    "AI_TIMEOUT_SECONDS": "40",
+    "AI_RETRIES": "1",
+
+    "SAFETY_KEYWORDS": "true",
+
+    "HISTORY_TURNS": "6",
+    "HISTORY_TTL_HOURS": "24",
+    "MAX_INPUT_CHARS": "1000",
+    "ALLOWED_USER_IDS": "",
+    "LOADING_SECONDS": "30",
+    "PUSH_FALLBACK": "false"
+  }
+}
